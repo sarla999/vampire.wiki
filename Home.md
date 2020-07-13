@@ -4,5 +4,5 @@
 
 [有问题了可以谷歌下](https://www.google.com)
 
-![盲人摸象](http://www.mux5.com/picture/9d409ce30d1721be01348a3517346b6d.jpg)
+![盲人摸象](![](http://www.mux5.com/picture/9d409ce30d1721be01348a3517346b6d.jpg))
 
